@@ -64,3 +64,7 @@ docker tag 2bd2f120cd5a 你的harbor地址/library/nginx:v1
 
 # 推送
 docker push 你的harbor地址/library/nginx:v1
+
+
+http://172.16.96.201:8080/   #jenkins
+http://172.16.96.100:8080/   #harbor
